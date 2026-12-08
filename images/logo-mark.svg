@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="True Colors Auto Body">
+  <path d="M32 3 58 11.5V32c0 15.2-11.4 25.4-26 29C17.4 57.4 6 47.2 6 32V11.5Z" fill="#0F1D3A" stroke="#FF6A13" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 8.4 53 15.3V32c0 12-8.8 20.4-21 23.7C19.8 52.4 11 44 11 32V15.3Z" fill="none" stroke="#2A4478" stroke-width="1.2"/>
+  <g transform="translate(5.2 0) skewX(-12)">
+    <path d="M14.5 16h19v5.6h-6.6V41h-5.8V21.6h-6.6Z" fill="#FFFFFF"/>
+    <path d="M51.4 22.6A8.2 8.2 0 1 0 51.4 34.4" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  </g>
+  <path d="M13.5 47.5 52 40.2c-.6 1.9-1.4 3.6-2.4 5.2L17.4 51.6c-1.5-1.2-2.8-2.6-3.9-4.1Z" fill="#FF6A13"/>
+</svg>
