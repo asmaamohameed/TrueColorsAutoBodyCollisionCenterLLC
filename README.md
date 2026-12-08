@@ -18,3 +18,9 @@ Then open http://localhost:5173
 - Phone, address and hours are in `index.html`. Search for `702` or `Monday`.
 - Logo: `images/logo-mark.svg`
 - Photos: `images/*.webp` (the originals from Google Maps are in `images/raw/`, which git ignores)
+
+## Quote form
+The hero form works without a backend. On submit it opens the visitor's text app with a pre-filled message to (702) 802-1042.
+To receive requests by email instead (more reliable on desktop):
+1. Create a free form at https://formspree.io and copy its endpoint (`https://formspree.io/f/xxxxxxx`).
+2. In `index.html`, search for `FORM_ENDPOINT` and paste the endpoint between the quotes.
