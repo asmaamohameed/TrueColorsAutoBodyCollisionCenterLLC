@@ -155,7 +155,7 @@ p{margin:0}
 .hero-next{display:none}
 @keyframes nudge{0%,100%{translate:0 0}50%{translate:0 5px}}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,var(--navy-950) 18%,rgba(7,15,32,.82) 52%,rgba(7,15,32,.55) 100%)}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--orange) 0 40%,transparent 40% 42%,var(--orange) 42% 44%,transparent 44%);transform-origin:left;animation:draw 1.2s var(--ease-out) .5s both}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(-55deg,var(--orange) 0 14px,var(--navy-900) 14px 22px);transform-origin:left;animation:draw 1.2s var(--ease-out) .5s both}
 .hero-glow{position:absolute;z-index:-1;right:-10%;top:10%;width:55vw;max-width:760px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,106,19,.22),transparent 62%);animation:glow 9s ease-in-out infinite alternate;pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(48px,8vw,96px) 0 clamp(64px,9vw,112px)}
 /* staggered hero entrance */
@@ -438,11 +438,8 @@ p{margin:0}
 .visit-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
 .map-wrap{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:420px;background:var(--navy-800);border:1px solid rgba(255,255,255,.08)}
 .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.85)}
-.map-photo{position:absolute;left:14px;bottom:14px;width:150px;border-radius:var(--r-md);overflow:hidden;border:3px solid var(--white);box-shadow:var(--shadow)}
-.map-photo span{display:block;padding:6px 8px;background:var(--white);color:var(--ink);font-size:.78rem;font-weight:700;line-height:1.2}
 @media (max-width: 900px){.visit-grid{grid-template-columns:1fr}.map-wrap{min-height:340px}}
 @media (max-width: 420px){.visit-actions{grid-template-columns:1fr}}
-@media (max-width: 600px){.map-photo{width:96px;left:10px;bottom:10px}.map-photo span{font-size:.7rem}}
 
 /* CTA band */
 .cta-band{background:var(--orange);color:var(--navy-950);padding:clamp(48px,7vw,80px) 0;position:relative;overflow:hidden}
@@ -976,7 +973,6 @@ dialog.lightbox[open]::backdrop{animation:fadeIn .3s ease}
         </div>
         <div class="map-wrap reveal">
           <iframe title="Map showing True Colors Auto Body at 4695 Nevso Dr #8, Las Vegas" src="https://maps.google.com/maps?q=True%20Colors%20Auto%20Body%20Collision%20Center%2C%204695%20Nevso%20Dr%20%238%2C%20Las%20Vegas%2C%20NV%2089103&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          <div class="map-photo"><img src="images/shop-front-800.webp" alt="The shop front, unit 8" width="800" height="1067" loading="lazy"><span>Unit #8: look for the flag</span></div>
         </div>
       </div>
     </div>
